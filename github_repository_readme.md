@@ -67,8 +67,3 @@ pip install numpy pandas scikit-learn matplotlib seaborn imbalanced-learn
 
 ---
 
-## Anggota Kelompok
-* **[Nama Lengkap Anggota 1]** — `[NIM]`
-* **[Nama Lengkap Anggota 2]** — `[NIM]`
-* **[Nama Lengkap Anggota 3]** — `[NIM]`
-* **[Nama Lengkap Anggota 4]** — `[NIM]` *(hapus jika beranggotakan 3 orang)*
